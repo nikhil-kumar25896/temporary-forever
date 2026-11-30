@@ -1,0 +1,13 @@
+{
+  "name": "temporary-forever",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Find a Git repository's oldest workaround and give it a birthday card.",
+  "type": "module",
+  "bin": {
+    "temporary-forever": "./bin/temporary-forever.mjs"
+  },
+  "files": ["bin", "lib", "examples/birthday.png"],
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test"}
+}
